@@ -1,0 +1,4 @@
+condition,attempts,correct,accuracy,mean_completion_tokens
+accuracy_only,4,4,1.0000000000,1859.25
+gamma_0.4,4,4,1.0000000000,1727.25
+gamma_0.6,4,3,0.7500000000,2211.00

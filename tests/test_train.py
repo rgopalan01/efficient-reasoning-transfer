@@ -153,7 +153,7 @@ def test_grpo_config_rejects_invalid_warmup_ratio(tmp_path):
 
 
 def test_training_memory_overrides_preserve_effective_batch():
-    config_path = Path(__file__).parents[1] / "configs" / "efficiency.yaml"
+    config_path = Path(__file__).parents[1] / "configs" / "t4_efficiency.yaml"
     resolved = load_config(
         config_path,
         max_steps=1,
